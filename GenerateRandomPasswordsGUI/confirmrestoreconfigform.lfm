@@ -1,0 +1,66 @@
+object Form2: TForm2
+  Left = 800
+  Height = 229
+  Top = 447
+  Width = 320
+  Caption = 'Restore Default Config'
+  ClientHeight = 229
+  ClientWidth = 320
+  Font.Height = -16
+  KeyPreview = True
+  OnKeyUp = FormKeyUp
+  OnShow = FormShow
+  object TextPanel: TPanel
+    Left = 0
+    Height = 96
+    Top = 0
+    Width = 320
+    Align = alClient
+    ClientHeight = 96
+    ClientWidth = 320
+    ParentBidiMode = False
+    TabOrder = 0
+    object DefaultConfigLabel: TLabel
+      Left = 25
+      Height = 21
+      Top = 25
+      Width = 165
+      Caption = '$(DefaultConfiguration)'
+    end
+  end
+  object ConfirmPanel: TPanel
+    Left = 0
+    Height = 133
+    Top = 96
+    Width = 320
+    Align = alBottom
+    ClientHeight = 133
+    ClientWidth = 320
+    TabOrder = 1
+    object ConfirmLabel: TLabel
+      Left = 71
+      Height = 42
+      Top = 12
+      Width = 179
+      Caption = 'Do you confirm to restore'#13#10'the default config ?'
+    end
+    object YesButton: TButton
+      Left = 55
+      Height = 40
+      Top = 72
+      Width = 90
+      Caption = 'Yes'
+      TabOrder = 0
+      OnClick = YesButtonClick
+    end
+    object NoButton: TButton
+      Left = 175
+      Height = 40
+      Top = 72
+      Width = 90
+      Caption = 'No'
+      TabOrder = 1
+      OnClick = NoButtonClick
+    end
+  end
+end

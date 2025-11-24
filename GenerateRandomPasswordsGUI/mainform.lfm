@@ -1,0 +1,209 @@
+object Form1: TForm1
+  Left = 800
+  Height = 595
+  Top = 279
+  Width = 330
+  BorderIcons = [biSystemMenu, biMinimize]
+  BorderStyle = bsSingle
+  Caption = 'Random Passwords Generator'
+  ClientHeight = 595
+  ClientWidth = 330
+  Font.Height = -16
+  KeyPreview = True
+  Position = poScreenCenter
+  LCLVersion = '4.2.0.0'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyUp = FormKeyUp
+  object RestoreConfigPanel: TPanel
+    Left = 0
+    Height = 40
+    Top = 0
+    Width = 330
+    Align = alTop
+    ClientHeight = 40
+    ClientWidth = 330
+    TabOrder = 0
+    object RestoreConfigButton: TButton
+      Left = 194
+      Height = 30
+      Top = 5
+      Width = 129
+      Anchors = [akTop, akRight]
+      Caption = 'Restore Config'
+      TabOrder = 0
+      OnClick = RestoreConfigButtonClick
+    end
+  end
+  object PasswordLengthPanel: TPanel
+    Left = 0
+    Height = 240
+    Top = 40
+    Width = 330
+    Align = alTop
+    ClientHeight = 240
+    ClientWidth = 330
+    TabOrder = 1
+    object UseFixedLengthRadioButton: TRadioButton
+      Left = 40
+      Height = 25
+      Top = 17
+      Width = 140
+      Caption = 'Password length :'
+      Checked = True
+      TabOrder = 5
+      TabStop = True
+      OnChange = UseFixedLengthRadioButtonChange
+    end
+    object PasswordLengthEdit: TEdit
+      Left = 250
+      Height = 29
+      Top = 15
+      Width = 40
+      AutoSize = False
+      ParentBidiMode = False
+      TabOrder = 3
+      Text = '14'
+    end
+    object UseCustomLengthRadioButton: TRadioButton
+      Left = 40
+      Height = 25
+      Top = 57
+      Width = 154
+      Caption = 'Use custom length :'
+      TabOrder = 4
+    end
+    object NumberOfLettersLabel: TLabel
+      Left = 58
+      Height = 21
+      Top = 94
+      Width = 130
+      Caption = 'Number of letters :'
+    end
+    object NumberOfLettersEdit: TEdit
+      Left = 250
+      Height = 29
+      Top = 90
+      Width = 40
+      AutoSize = False
+      ParentBidiMode = False
+      TabOrder = 0
+      Text = '8'
+    end
+    object NumberOfDigitsLabel: TLabel
+      Left = 58
+      Height = 21
+      Top = 144
+      Width = 125
+      Caption = 'Number of digits :'
+    end
+    object NumberOfDigitsEdit: TEdit
+      Left = 250
+      Height = 29
+      Top = 140
+      Width = 40
+      AutoSize = False
+      ParentBidiMode = False
+      TabOrder = 1
+      Text = '4'
+    end
+    object NumberOfSpecialCharsLabel: TLabel
+      Left = 58
+      Height = 21
+      Top = 192
+      Width = 175
+      Caption = 'Number of special chars :'
+    end
+    object NumberOfSpecialCharsEdit: TEdit
+      Left = 250
+      Height = 29
+      Top = 190
+      Width = 40
+      AutoSize = False
+      ParentBidiMode = False
+      TabOrder = 2
+      Text = '2'
+    end
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 140
+    Top = 280
+    Width = 330
+    Align = alTop
+    ClientHeight = 140
+    ClientWidth = 330
+    TabOrder = 2
+    object SpecialCharsLabel: TLabel
+      Left = 41
+      Height = 21
+      Top = 19
+      Width = 118
+      Caption = 'Special chars (?) :'
+    end
+    object SpecialCharsEdit: TEdit
+      Left = 170
+      Height = 29
+      Top = 15
+      Width = 120
+      AutoSize = False
+      ParentBidiMode = False
+      TabOrder = 1
+      Text = '$_-'
+    end
+    object AvoidConfusingLettersCheckBox: TCheckBox
+      Left = 41
+      Height = 25
+      Top = 55
+      Width = 198
+      Caption = 'Avoid confusing letters (?)'
+      TabOrder = 0
+    end
+    object StartByALetterCheckBox: TCheckBox
+      Left = 41
+      Height = 25
+      Top = 95
+      Width = 124
+      Caption = 'Start by a letter'
+      TabOrder = 2
+    end
+  end
+  object GenerateAndCopyPanel: TPanel
+    Left = 0
+    Height = 172
+    Top = 420
+    Width = 330
+    Align = alTop
+    BevelOuter = bvNone
+    ClientHeight = 172
+    ClientWidth = 330
+    TabOrder = 3
+    object GeneratePasswordButton: TButton
+      Left = 120
+      Height = 40
+      Top = 15
+      Width = 90
+      Caption = 'Generate'
+      TabOrder = 0
+      OnClick = GeneratePasswordButtonClick
+    end
+    object GeneratedPasswordEdit: TEdit
+      Left = 40
+      Height = 29
+      Top = 70
+      Width = 250
+      AutoSize = False
+      TabOrder = 1
+      OnChange = GeneratedPasswordEditChange
+    end
+    object CopyToClipboardButton: TButton
+      Left = 120
+      Height = 40
+      Top = 120
+      Width = 90
+      Caption = 'Copy'
+      TabOrder = 2
+      OnClick = CopyToClipboardButtonClick
+    end
+  end
+end
